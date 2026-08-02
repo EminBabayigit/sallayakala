@@ -1,0 +1,152 @@
+[
+  {
+    "id": "yemli-1", "rigId": "yemli-takim", "stepNumber": 1,
+    "title": "Kamışı Hazırla", "icon": "🎣",
+    "description": "Teleskopik kamışı açın veya ekleme kamışın parçalarını birleştirin. Halkalar düz bir çizgide olmalı.",
+    "tip": "Parçaları birleştirirken fazla sıkmayın, sökerken zorlanırsınız."
+  },
+  {
+    "id": "yemli-2", "rigId": "yemli-takim", "stepNumber": 2,
+    "title": "Makineyi Tak", "icon": "⚙️",
+    "description": "Makineyi kamışın makine yuvasına oturtun ve vidasını sıkın. Makine sağlam durmalı.",
+    "tip": "Makine ayağı yuvaya tam oturmalı, sallanmamalı."
+  },
+  {
+    "id": "yemli-3", "rigId": "yemli-takim", "stepNumber": 3,
+    "title": "Misinayı Geçir", "icon": "🧵",
+    "description": "Makinedeki misinayı kamışın tüm halkalarından sırasıyla geçirin. En uçtaki küçük halkayı atlamayın.",
+    "tip": "Bir halka bile atlarsanız kamış doğru çalışmaz, dikkatli olun."
+  },
+  {
+    "id": "yemli-4", "rigId": "yemli-takim", "stepNumber": 4,
+    "title": "Kurşunu Ekle", "icon": "⬛",
+    "description": "Misinaya kurşunu geçirin. Damla kurşun için misinayı deliğinden geçirip altına fırdöndü bağlayın.",
+    "tip": "Kurşun ağırlığı avlanacağınız yerin derinliği ve akıntısına göre seçilmeli."
+  },
+  {
+    "id": "yemli-5", "rigId": "yemli-takim", "stepNumber": 5,
+    "title": "Fırdöndüyü Bağla", "icon": "🔄",
+    "description": "Kurşunun altına fırdöndü bağlayın. Bu, misinayın dönmesini ve dolanmasını engeller.",
+    "tip": "Clinch düğümüyle sağlam bağlayın."
+  },
+  {
+    "id": "yemli-6", "rigId": "yemli-takim", "stepNumber": 6,
+    "title": "Öncül ve İğneyi Bağla", "icon": "🪝",
+    "description": "Fırdöndünün diğer ucuna 30-50 cm öncül misina bağlayın. Öncülün ucuna iğneyi düğümleyin.",
+    "tip": "Öncül misina ana misinadan ince olmalı, balık görmemeli."
+  },
+  {
+    "id": "yemli-7", "rigId": "yemli-takim", "stepNumber": 7,
+    "title": "Yemi Tak", "icon": "🪱",
+    "description": "Seçtiğiniz yemi iğneye takın. İğne ucu hafifçe görünebilir ama yem sağlam durmalı.",
+    "tip": "Yem iğnede dönmemeli, atınca düşmemeli."
+  },
+  {
+    "id": "capari-1", "rigId": "capari-takim", "stepNumber": 1,
+    "title": "Kamışı Hazırla", "icon": "🎣",
+    "description": "Spinning veya teleskopik kamışınızı hazırlayın ve makineyi takın.",
+    "tip": "Çapari için 2.40m-3.00m arası kamış ideal."
+  },
+  {
+    "id": "capari-2", "rigId": "capari-takim", "stepNumber": 2,
+    "title": "Misinayı Geçir", "icon": "🧵",
+    "description": "Ana misinayı tüm halkalardan geçirin.",
+    "tip": "PE ip kullanıyorsanız uçuna mono shock leader bağlayın."
+  },
+  {
+    "id": "capari-3", "rigId": "capari-takim", "stepNumber": 3,
+    "title": "Çapari Takımını Bağla", "icon": "✨",
+    "description": "Hazır çapari takımının üst ucunu ana misinaya bağlayın. Takımdaki tüm iğnelerin serbest durduğunu kontrol edin.",
+    "tip": "Çapari renklerini deniz durumuna göre seçin - berrak suda doğal, bulanık suda parlak."
+  },
+  {
+    "id": "capari-4", "rigId": "capari-takim", "stepNumber": 4,
+    "title": "Çapari Kurşununu Tak", "icon": "⬛",
+    "description": "Çapari takımının alt ucuna uygun ağırlıkta kurşun bağlayın.",
+    "tip": "Derin su ve akıntılı yerlerde daha ağır kurşun kullanın."
+  },
+  {
+    "id": "spinning-1", "rigId": "spinning-takim", "stepNumber": 1,
+    "title": "Kamışı Hazırla", "icon": "🎣",
+    "description": "Spinning kamışın parçalarını birleştirin. Halkalar aynı hizaya gelmeli.",
+    "tip": "Spinning kamış seçerken aksiyon ve güç değerlerine dikkat edin."
+  },
+  {
+    "id": "spinning-2", "rigId": "spinning-takim", "stepNumber": 2,
+    "title": "Makineyi Tak", "icon": "⚙️",
+    "description": "Spinning makineyi kamışa takıp sıkın. PE örgü ipi halkaların hepsinden geçirin.",
+    "tip": "PE ip kullanımında mutlaka fluorocarbon öncül bağlayın."
+  },
+  {
+    "id": "spinning-3", "rigId": "spinning-takim", "stepNumber": 3,
+    "title": "Öncül Bağla", "icon": "🧵",
+    "description": "PE ipin ucuna 1-1.5m fluorocarbon öncül bağlayın. FG veya Alberto düğümü kullanın.",
+    "tip": "Fluorocarbon suda görünmez, bu balığı ürkütmemeyi sağlar."
+  },
+  {
+    "id": "spinning-4", "rigId": "spinning-takim", "stepNumber": 4,
+    "title": "Snap Klips veya Sahte Yem Tak", "icon": "🎯",
+    "description": "Öncülün ucuna snap klips bağlayın. Klipse istediğiniz sahte yemi takın. Veya doğrudan jig head + silikon yem bağlayın.",
+    "tip": "Snap klips sayesinde yemi hızlıca değiştirebilirsiniz."
+  },
+  {
+    "id": "samandirali-1", "rigId": "samandirali-takim", "stepNumber": 1,
+    "title": "Kamışı Hazırla", "icon": "🎣",
+    "description": "Match veya teleskopik kamışı hazırlayın ve makineyi takın.",
+    "tip": "Şamandıralı av için uzun kamışlar (3.60m+) tercih edilir."
+  },
+  {
+    "id": "samandirali-2", "rigId": "samandirali-takim", "stepNumber": 2,
+    "title": "Misinayı Geçir", "icon": "🧵",
+    "description": "Ana misinayı tüm halkalardan geçirin.",
+    "tip": "0.20-0.25mm monofilament misina ideal."
+  },
+  {
+    "id": "samandirali-3", "rigId": "samandirali-takim", "stepNumber": 3,
+    "title": "Şamandırayı Tak", "icon": "🔴",
+    "description": "Misinaya şamandıra stoperini geçirin, ardından şamandırayı takın. Stoper ile derinliği ayarlayın.",
+    "tip": "Derinliği balığın olduğu seviyeye ayarlamak önemli."
+  },
+  {
+    "id": "samandirali-4", "rigId": "samandirali-takim", "stepNumber": 4,
+    "title": "Kurşunları Diz", "icon": "⬛",
+    "description": "Şamandıranın altına küçük kesme kurşunları sıralayın. Şamandıra suda dik durmalı.",
+    "tip": "Doğru ağırlık: şamandıranın sadece ucu su üstünde kalmalı."
+  },
+  {
+    "id": "samandirali-5", "rigId": "samandirali-takim", "stepNumber": 5,
+    "title": "Fırdöndü, Öncül ve İğne", "icon": "🪝",
+    "description": "En alta fırdöndü bağlayın, 20-30cm öncül takıp ucuna iğneyi düğümleyin.",
+    "tip": "Öncül kısa tutun ki yem doğal hareket etsin."
+  },
+  {
+    "id": "samandirali-6", "rigId": "samandirali-takim", "stepNumber": 6,
+    "title": "Yemi Tak", "icon": "🪱",
+    "description": "İğneye ekmek hamuru, karides veya kum kurdu takın.",
+    "tip": "Şamandıra batarsa yem çok ağır demek, küçültün."
+  },
+  {
+    "id": "lrf-1", "rigId": "lrf-takim", "stepNumber": 1,
+    "title": "LRF Kamışı Hazırla", "icon": "🎣",
+    "description": "Ultra hafif LRF kamışınızı birleştirin. 1.80-2.10m arası kamış ideal.",
+    "tip": "LRF kamışları çok hassastır, dikkatli kullanın."
+  },
+  {
+    "id": "lrf-2", "rigId": "lrf-takim", "stepNumber": 2,
+    "title": "Makine ve İp", "icon": "⚙️",
+    "description": "1000-2000 boy makineyi takın. İnce PE ip (0.4-0.8 PE) kullanın.",
+    "tip": "Çok ince ip kullanıldığı için düğümlere dikkat edin."
+  },
+  {
+    "id": "lrf-3", "rigId": "lrf-takim", "stepNumber": 3,
+    "title": "Fluorocarbon Öncül", "icon": "🧵",
+    "description": "PE ipin ucuna 0.14-0.18mm fluorocarbon öncül bağlayın.",
+    "tip": "LRF'de öncül çok ince olmalı, balık ürkmesin."
+  },
+  {
+    "id": "lrf-4", "rigId": "lrf-takim", "stepNumber": 4,
+    "title": "Jig Head + Silikon Yem", "icon": "🎯",
+    "description": "1-3g jig head'e küçük silikon yem takın. Öncüle bağlayın.",
+    "tip": "Doğal renk silikonlar (yeşil, kahve) kayalıklarda çok etkili."
+  }
+]

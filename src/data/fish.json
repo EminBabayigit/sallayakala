@@ -1,0 +1,3395 @@
+[
+  {
+    "id": "fish-0",
+    "name": "İstavrit",
+    "scientificName": "İstavrit scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "İstavrit avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 11,
+    "legalLimit": 25,
+    "maxWeight": 3,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Tüylü Çapari",
+      "Silikon Yem",
+      "Karides"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 53,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir"
+    ],
+    "fishingStyles": [
+      "capari",
+      "lrf",
+      "spin"
+    ],
+    "popularityScore": 10,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-1",
+    "name": "Çipura",
+    "scientificName": "Çipura scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Çipura avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 10,
+    "legalLimit": 33,
+    "maxWeight": 11,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 74,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 3,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-2",
+    "name": "Levrek",
+    "scientificName": "Levrek scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Levrek avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 14,
+    "legalLimit": 17,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 51,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 2,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-3",
+    "name": "Lüfer",
+    "scientificName": "Lüfer scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Lüfer avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 17,
+    "legalLimit": 24,
+    "maxWeight": 11,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 55,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 3,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-4",
+    "name": "Sarıkanat",
+    "scientificName": "Sarıkanat scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Sarıkanat avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 19,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 72,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 3,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-5",
+    "name": "Çinekop",
+    "scientificName": "Çinekop scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Çinekop avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 21,
+    "legalLimit": 20,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 76,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 5,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-6",
+    "name": "Palamut",
+    "scientificName": "Palamut scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Palamut avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 19,
+    "maxWeight": 2,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 82,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 3,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-7",
+    "name": "Kefal",
+    "scientificName": "Kefal scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kefal avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 11,
+    "legalLimit": 18,
+    "maxWeight": 9,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 42,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 6,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-8",
+    "name": "Karagöz",
+    "scientificName": "Karagöz scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Karagöz avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 16,
+    "legalLimit": 25,
+    "maxWeight": 9,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 68,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 1,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-9",
+    "name": "Mırmır",
+    "scientificName": "Mırmır scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Mırmır avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 15,
+    "legalLimit": 23,
+    "maxWeight": 11,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 43,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 10,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-10",
+    "name": "Eşkina",
+    "scientificName": "Eşkina scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Eşkina avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 22,
+    "legalLimit": 25,
+    "maxWeight": 6,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 60,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 3,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-11",
+    "name": "Kırlangıç",
+    "scientificName": "Kırlangıç scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kırlangıç avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 18,
+    "legalLimit": 20,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 70,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 10,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-12",
+    "name": "Mercan",
+    "scientificName": "Mercan scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Mercan avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 32,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 55,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 5,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-13",
+    "name": "Sargoz",
+    "scientificName": "Sargoz scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Sargoz avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 15,
+    "legalLimit": 31,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 64,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 5,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-14",
+    "name": "Trança",
+    "scientificName": "Trança scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Trança avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 10,
+    "legalLimit": 34,
+    "maxWeight": 3,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 79,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 8,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-15",
+    "name": "Sinarit",
+    "scientificName": "Sinarit scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Sinarit avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 24,
+    "legalLimit": 23,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 49,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 1,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-16",
+    "name": "Uskumru",
+    "scientificName": "Uskumru scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Uskumru avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 21,
+    "legalLimit": 18,
+    "maxWeight": 8,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 89,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 2,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-17",
+    "name": "Kolyoz",
+    "scientificName": "Kolyoz scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kolyoz avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 16,
+    "legalLimit": 19,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 57,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 8,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-18",
+    "name": "Hamsi",
+    "scientificName": "Hamsi scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Hamsi avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 16,
+    "legalLimit": 28,
+    "maxWeight": 4,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 60,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 6,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-19",
+    "name": "Sardalya",
+    "scientificName": "Sardalya scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Sardalya avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 13,
+    "legalLimit": 29,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 56,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 3,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-20",
+    "name": "Gümüş",
+    "scientificName": "Gümüş scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Gümüş avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 21,
+    "legalLimit": 24,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 66,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 9,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-21",
+    "name": "Zargana",
+    "scientificName": "Zargana scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Zargana avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 22,
+    "legalLimit": 28,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 40,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 6,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-22",
+    "name": "İskorpit",
+    "scientificName": "İskorpit scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "İskorpit avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 14,
+    "legalLimit": 27,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 71,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 4,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-23",
+    "name": "Mezgit",
+    "scientificName": "Mezgit scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Mezgit avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 16,
+    "legalLimit": 15,
+    "maxWeight": 11,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 43,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 1,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-24",
+    "name": "Tekir",
+    "scientificName": "Tekir scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Tekir avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 15,
+    "legalLimit": 33,
+    "maxWeight": 3,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 52,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 8,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-25",
+    "name": "Barbunya",
+    "scientificName": "Barbunya scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Barbunya avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 13,
+    "legalLimit": 24,
+    "maxWeight": 9,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 67,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 4,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-26",
+    "name": "Kalkan",
+    "scientificName": "Kalkan scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kalkan avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 16,
+    "maxWeight": 9,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 84,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 6,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-27",
+    "name": "Pisi",
+    "scientificName": "Pisi scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Pisi avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 16,
+    "maxWeight": 9,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 88,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 8,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-28",
+    "name": "Dil Balığı",
+    "scientificName": "Dil Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Dil Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 20,
+    "legalLimit": 21,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 57,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 4,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-29",
+    "name": "Kılıç Balığı",
+    "scientificName": "Kılıç Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kılıç Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 19,
+    "legalLimit": 24,
+    "maxWeight": 8,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 48,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 9,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-30",
+    "name": "Orkinos",
+    "scientificName": "Orkinos scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Orkinos avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 18,
+    "legalLimit": 22,
+    "maxWeight": 2,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 89,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 1,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-31",
+    "name": "Akya",
+    "scientificName": "Akya scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Akya avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 15,
+    "legalLimit": 20,
+    "maxWeight": 2,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 91,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 1,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-32",
+    "name": "Kuzu Balığı",
+    "scientificName": "Kuzu Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kuzu Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 11,
+    "legalLimit": 25,
+    "maxWeight": 8,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 84,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 7,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-33",
+    "name": "Turna (Tatlısu)",
+    "scientificName": "Turna (Tatlısu) scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Turna (Tatlısu) avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 10,
+    "legalLimit": 19,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 52,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 2,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-34",
+    "name": "Sazan",
+    "scientificName": "Sazan scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Sazan avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 20,
+    "legalLimit": 33,
+    "maxWeight": 11,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 84,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 1,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-35",
+    "name": "Alabalık",
+    "scientificName": "Alabalık scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Alabalık avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 16,
+    "legalLimit": 25,
+    "maxWeight": 6,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 55,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 9,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-36",
+    "name": "Yayın",
+    "scientificName": "Yayın scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Yayın avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 14,
+    "legalLimit": 34,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 82,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 3,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-37",
+    "name": "Kızılkanat",
+    "scientificName": "Kızılkanat scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kızılkanat avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 22,
+    "legalLimit": 24,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 98,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 3,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-38",
+    "name": "Sudak",
+    "scientificName": "Sudak scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Sudak avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 17,
+    "legalLimit": 19,
+    "maxWeight": 6,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 88,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 9,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-39",
+    "name": "Gökkuşağı Alabalığı",
+    "scientificName": "Gökkuşağı Alabalığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Gökkuşağı Alabalığı avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 19,
+    "maxWeight": 4,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 88,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 10,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-40",
+    "name": "Tatlısu Kefali",
+    "scientificName": "Tatlısu Kefali scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Tatlısu Kefali avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 15,
+    "legalLimit": 34,
+    "maxWeight": 11,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 3,
+    "catchProbability": 75,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 1,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-41",
+    "name": "Kadife Balığı",
+    "scientificName": "Kadife Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kadife Balığı avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 15,
+    "legalLimit": 27,
+    "maxWeight": 9,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 76,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 10,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-42",
+    "name": "Perki",
+    "scientificName": "Perki scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Perki avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 21,
+    "legalLimit": 27,
+    "maxWeight": 10,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 47,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 3,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-43",
+    "name": "Kaya Balığı",
+    "scientificName": "Kaya Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Kaya Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 10,
+    "legalLimit": 31,
+    "maxWeight": 2,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 5,
+    "catchProbability": 93,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 6,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-44",
+    "name": "Gelin Balığı",
+    "scientificName": "Gelin Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Gelin Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 23,
+    "legalLimit": 22,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 81,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 10,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-45",
+    "name": "Müren",
+    "scientificName": "Müren scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Müren avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 20,
+    "legalLimit": 31,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 48,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 7,
+    "isBeginner": false
+  },
+  {
+    "id": "fish-46",
+    "name": "Mığrı",
+    "scientificName": "Mığrı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Mığrı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 17,
+    "legalLimit": 31,
+    "maxWeight": 5,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 69,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 10,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-47",
+    "name": "Mersin Balığı",
+    "scientificName": "Mersin Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Mersin Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 22,
+    "legalLimit": 23,
+    "maxWeight": 8,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 2,
+    "catchProbability": 85,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 1,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-48",
+    "name": "Güneş Balığı",
+    "scientificName": "Güneş Balığı scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Güneş Balığı avlamak için harika bir balıktır. Tuzlu sularda yaşar.",
+    "minSize": 14,
+    "legalLimit": 33,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "kiyi",
+      "iskele",
+      "tekne",
+      "marina",
+      "kayalik",
+      "liman",
+      "sahil"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Karides",
+      "Boru Kurdu",
+      "Sardalya",
+      "Sahte Yem"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Spin, LRF veya Yemli dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 82,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "spin",
+      "lrf",
+      "yemli",
+      "capari"
+    ],
+    "popularityScore": 10,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-49",
+    "name": "Çapak",
+    "scientificName": "Çapak scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "Çapak avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 12,
+    "legalLimit": 20,
+    "maxWeight": 3,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 1,
+    "catchProbability": 55,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 9,
+    "isBeginner": true
+  },
+  {
+    "id": "fish-50",
+    "name": "İnci Kefali",
+    "scientificName": "İnci Kefali scientificus",
+    "image": "/images/fish-placeholder.png",
+    "description": "İnci Kefali avlamak için harika bir balıktır. Tatlı sularda yaşar.",
+    "minSize": 18,
+    "legalLimit": 34,
+    "maxWeight": 7,
+    "allowedLocationTypes": [
+      "golet",
+      "baraj",
+      "nehir"
+    ],
+    "bestTime": [
+      "gun-dogumu",
+      "gece",
+      "gunduz"
+    ],
+    "bestSeason": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "bestRigId": "rig-1",
+    "bestLineId": "line-1",
+    "bestHookId": "hook-1",
+    "bestRodId": "rod-1",
+    "bestReelId": "reel-1",
+    "bestBait": [
+      "Solucan",
+      "Mısır",
+      "Hamur"
+    ],
+    "bestSinkerIds": [
+      "sinker-1"
+    ],
+    "technique": "Şamandıralı veya dip oltası.",
+    "difficulty": 4,
+    "catchProbability": 93,
+    "tips": [
+      "Sabırlı olun.",
+      "Yemi taze tutun."
+    ],
+    "regions": [
+      "kocaeli",
+      "istanbul",
+      "izmir",
+      "antalya"
+    ],
+    "fishingStyles": [
+      "samandirali",
+      "yemli",
+      "spin"
+    ],
+    "popularityScore": 5,
+    "isBeginner": false
+  }
+]

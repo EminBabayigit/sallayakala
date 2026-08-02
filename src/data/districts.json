@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "adana-merkez",
+    "cityId": "adana",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "adana-ilce1",
+    "cityId": "adana",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "adiyaman-merkez",
+    "cityId": "adiyaman",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "adiyaman-ilce1",
+    "cityId": "adiyaman",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "afyonkarahisar-merkez",
+    "cityId": "afyonkarahisar",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "afyonkarahisar-ilce1",
+    "cityId": "afyonkarahisar",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "agri-merkez",
+    "cityId": "agri",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "agri-ilce1",
+    "cityId": "agri",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "amasya-merkez",
+    "cityId": "amasya",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "amasya-ilce1",
+    "cityId": "amasya",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "ankara-merkez",
+    "cityId": "ankara",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "ankara-ilce1",
+    "cityId": "ankara",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "akseki",
+    "cityId": "antalya",
+    "name": "Akseki",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "aksu",
+    "cityId": "antalya",
+    "name": "Aksu",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "alanya",
+    "cityId": "antalya",
+    "name": "Alanya",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "demre",
+    "cityId": "antalya",
+    "name": "Demre",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "dosemealti",
+    "cityId": "antalya",
+    "name": "Döşemealtı",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "elmali",
+    "cityId": "antalya",
+    "name": "Elmalı",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "finike",
+    "cityId": "antalya",
+    "name": "Finike",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gazipasa",
+    "cityId": "antalya",
+    "name": "Gazipaşa",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gundogmus",
+    "cityId": "antalya",
+    "name": "Gündoğmuş",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "i̇bradi",
+    "cityId": "antalya",
+    "name": "İbradı",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kas",
+    "cityId": "antalya",
+    "name": "Kaş",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kemer",
+    "cityId": "antalya",
+    "name": "Kemer",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kepez",
+    "cityId": "antalya",
+    "name": "Kepez",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "konyaalti",
+    "cityId": "antalya",
+    "name": "Konyaaltı",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "korkuteli",
+    "cityId": "antalya",
+    "name": "Korkuteli",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kumluca",
+    "cityId": "antalya",
+    "name": "Kumluca",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "manavgat",
+    "cityId": "antalya",
+    "name": "Manavgat",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "muratpasa",
+    "cityId": "antalya",
+    "name": "Muratpaşa",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "serik",
+    "cityId": "antalya",
+    "name": "Serik",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "artvin-merkez",
+    "cityId": "artvin",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "artvin-ilce1",
+    "cityId": "artvin",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "aydin-merkez",
+    "cityId": "aydin",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "aydin-ilce1",
+    "cityId": "aydin",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "balikesir-merkez",
+    "cityId": "balikesir",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "balikesir-ilce1",
+    "cityId": "balikesir",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bilecik-merkez",
+    "cityId": "bilecik",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bilecik-ilce1",
+    "cityId": "bilecik",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bingol-merkez",
+    "cityId": "bingol",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bingol-ilce1",
+    "cityId": "bingol",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bitlis-merkez",
+    "cityId": "bitlis",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bitlis-ilce1",
+    "cityId": "bitlis",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bolu-merkez",
+    "cityId": "bolu",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bolu-ilce1",
+    "cityId": "bolu",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "burdur-merkez",
+    "cityId": "burdur",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "burdur-ilce1",
+    "cityId": "burdur",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bursa-merkez",
+    "cityId": "bursa",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bursa-ilce1",
+    "cityId": "bursa",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "canakkale-merkez",
+    "cityId": "canakkale",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "canakkale-ilce1",
+    "cityId": "canakkale",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "cankiri-merkez",
+    "cityId": "cankiri",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "cankiri-ilce1",
+    "cityId": "cankiri",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "corum-merkez",
+    "cityId": "corum",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "corum-ilce1",
+    "cityId": "corum",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "denizli-merkez",
+    "cityId": "denizli",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "denizli-ilce1",
+    "cityId": "denizli",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "diyarbakir-merkez",
+    "cityId": "diyarbakir",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "diyarbakir-ilce1",
+    "cityId": "diyarbakir",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "edirne-merkez",
+    "cityId": "edirne",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "edirne-ilce1",
+    "cityId": "edirne",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "elazig-merkez",
+    "cityId": "elazig",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "elazig-ilce1",
+    "cityId": "elazig",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "erzincan-merkez",
+    "cityId": "erzincan",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "erzincan-ilce1",
+    "cityId": "erzincan",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "erzurum-merkez",
+    "cityId": "erzurum",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "erzurum-ilce1",
+    "cityId": "erzurum",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "eskisehir-merkez",
+    "cityId": "eskisehir",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "eskisehir-ilce1",
+    "cityId": "eskisehir",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gaziantep-merkez",
+    "cityId": "gaziantep",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gaziantep-ilce1",
+    "cityId": "gaziantep",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "giresun-merkez",
+    "cityId": "giresun",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "giresun-ilce1",
+    "cityId": "giresun",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gumushane-merkez",
+    "cityId": "gumushane",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gumushane-ilce1",
+    "cityId": "gumushane",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "hakkari-merkez",
+    "cityId": "hakkari",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "hakkari-ilce1",
+    "cityId": "hakkari",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "hatay-merkez",
+    "cityId": "hatay",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "hatay-ilce1",
+    "cityId": "hatay",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "isparta-merkez",
+    "cityId": "isparta",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "isparta-ilce1",
+    "cityId": "isparta",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mersin-merkez",
+    "cityId": "mersin",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mersin-ilce1",
+    "cityId": "mersin",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "adalar",
+    "cityId": "istanbul",
+    "name": "Adalar",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "arnavutkoy",
+    "cityId": "istanbul",
+    "name": "Arnavutköy",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "atasehir",
+    "cityId": "istanbul",
+    "name": "Ataşehir",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "avcilar",
+    "cityId": "istanbul",
+    "name": "Avcılar",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bagcilar",
+    "cityId": "istanbul",
+    "name": "Bağcılar",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bahcelievler",
+    "cityId": "istanbul",
+    "name": "Bahçelievler",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bakirkoy",
+    "cityId": "istanbul",
+    "name": "Bakırköy",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "basaksehir",
+    "cityId": "istanbul",
+    "name": "Başakşehir",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bayrampasa",
+    "cityId": "istanbul",
+    "name": "Bayrampaşa",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "besiktas",
+    "cityId": "istanbul",
+    "name": "Beşiktaş",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "beykoz",
+    "cityId": "istanbul",
+    "name": "Beykoz",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "beylikduzu",
+    "cityId": "istanbul",
+    "name": "Beylikdüzü",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "beyoglu",
+    "cityId": "istanbul",
+    "name": "Beyoğlu",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "buyukcekmece",
+    "cityId": "istanbul",
+    "name": "Büyükçekmece",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "catalca",
+    "cityId": "istanbul",
+    "name": "Çatalca",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "cekmekoy",
+    "cityId": "istanbul",
+    "name": "Çekmeköy",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "esenler",
+    "cityId": "istanbul",
+    "name": "Esenler",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "esenyurt",
+    "cityId": "istanbul",
+    "name": "Esenyurt",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "eyupsultan",
+    "cityId": "istanbul",
+    "name": "Eyüpsultan",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "fatih",
+    "cityId": "istanbul",
+    "name": "Fatih",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gaziosmanpasa",
+    "cityId": "istanbul",
+    "name": "Gaziosmanpaşa",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gungoren",
+    "cityId": "istanbul",
+    "name": "Güngören",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kadikoy",
+    "cityId": "istanbul",
+    "name": "Kadıköy",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kagithane",
+    "cityId": "istanbul",
+    "name": "Kağıthane",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kartal",
+    "cityId": "istanbul",
+    "name": "Kartal",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kucukcekmece",
+    "cityId": "istanbul",
+    "name": "Küçükçekmece",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "maltepe",
+    "cityId": "istanbul",
+    "name": "Maltepe",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "pendik",
+    "cityId": "istanbul",
+    "name": "Pendik",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sancaktepe",
+    "cityId": "istanbul",
+    "name": "Sancaktepe",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sariyer",
+    "cityId": "istanbul",
+    "name": "Sarıyer",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "silivri",
+    "cityId": "istanbul",
+    "name": "Silivri",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sultanbeyli",
+    "cityId": "istanbul",
+    "name": "Sultanbeyli",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sultangazi",
+    "cityId": "istanbul",
+    "name": "Sultangazi",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sile",
+    "cityId": "istanbul",
+    "name": "Şile",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sisli",
+    "cityId": "istanbul",
+    "name": "Şişli",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tuzla",
+    "cityId": "istanbul",
+    "name": "Tuzla",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "umraniye",
+    "cityId": "istanbul",
+    "name": "Ümraniye",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "uskudar",
+    "cityId": "istanbul",
+    "name": "Üsküdar",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "zeytinburnu",
+    "cityId": "istanbul",
+    "name": "Zeytinburnu",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "aliaga",
+    "cityId": "izmir",
+    "name": "Aliağa",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "balcova",
+    "cityId": "izmir",
+    "name": "Balçova",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bayindir",
+    "cityId": "izmir",
+    "name": "Bayındır",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bayrakli",
+    "cityId": "izmir",
+    "name": "Bayraklı",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bergama",
+    "cityId": "izmir",
+    "name": "Bergama",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "beydag",
+    "cityId": "izmir",
+    "name": "Beydağ",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bornova",
+    "cityId": "izmir",
+    "name": "Bornova",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "buca",
+    "cityId": "izmir",
+    "name": "Buca",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "cesme",
+    "cityId": "izmir",
+    "name": "Çeşme",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "cigli",
+    "cityId": "izmir",
+    "name": "Çiğli",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "dikili",
+    "cityId": "izmir",
+    "name": "Dikili",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "foca",
+    "cityId": "izmir",
+    "name": "Foça",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gaziemir",
+    "cityId": "izmir",
+    "name": "Gaziemir",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "guzelbahce",
+    "cityId": "izmir",
+    "name": "Güzelbahçe",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "karabaglar",
+    "cityId": "izmir",
+    "name": "Karabağlar",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "karaburun",
+    "cityId": "izmir",
+    "name": "Karaburun",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "karsiyaka",
+    "cityId": "izmir",
+    "name": "Karşıyaka",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kemalpasa",
+    "cityId": "izmir",
+    "name": "Kemalpaşa",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kinik",
+    "cityId": "izmir",
+    "name": "Kınık",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kiraz",
+    "cityId": "izmir",
+    "name": "Kiraz",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "konak",
+    "cityId": "izmir",
+    "name": "Konak",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "menderes",
+    "cityId": "izmir",
+    "name": "Menderes",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "menemen",
+    "cityId": "izmir",
+    "name": "Menemen",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "narlidere",
+    "cityId": "izmir",
+    "name": "Narlıdere",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "odemis",
+    "cityId": "izmir",
+    "name": "Ödemiş",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "seferihisar",
+    "cityId": "izmir",
+    "name": "Seferihisar",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "selcuk",
+    "cityId": "izmir",
+    "name": "Selçuk",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tire",
+    "cityId": "izmir",
+    "name": "Tire",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "torbali",
+    "cityId": "izmir",
+    "name": "Torbalı",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "urla",
+    "cityId": "izmir",
+    "name": "Urla",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kars-merkez",
+    "cityId": "kars",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kars-ilce1",
+    "cityId": "kars",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kastamonu-merkez",
+    "cityId": "kastamonu",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kastamonu-ilce1",
+    "cityId": "kastamonu",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kayseri-merkez",
+    "cityId": "kayseri",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kayseri-ilce1",
+    "cityId": "kayseri",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kirklareli-merkez",
+    "cityId": "kirklareli",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kirklareli-ilce1",
+    "cityId": "kirklareli",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kirsehir-merkez",
+    "cityId": "kirsehir",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kirsehir-ilce1",
+    "cityId": "kirsehir",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "i̇zmit",
+    "cityId": "kocaeli",
+    "name": "İzmit",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "gebze",
+    "cityId": "kocaeli",
+    "name": "Gebze",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "darica",
+    "cityId": "kocaeli",
+    "name": "Darıca",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "cayirova",
+    "cityId": "kocaeli",
+    "name": "Çayırova",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "dilovasi",
+    "cityId": "kocaeli",
+    "name": "Dilovası",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "korfez",
+    "cityId": "kocaeli",
+    "name": "Körfez",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "derince",
+    "cityId": "kocaeli",
+    "name": "Derince",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "basiskele",
+    "cityId": "kocaeli",
+    "name": "Başiskele",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kartepe",
+    "cityId": "kocaeli",
+    "name": "Kartepe",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kandira",
+    "cityId": "kocaeli",
+    "name": "Kandıra",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "golcuk",
+    "cityId": "kocaeli",
+    "name": "Gölcük",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "karamursel",
+    "cityId": "kocaeli",
+    "name": "Karamürsel",
+    "hasCoast": true,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "konya-merkez",
+    "cityId": "konya",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "konya-ilce1",
+    "cityId": "konya",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kutahya-merkez",
+    "cityId": "kutahya",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kutahya-ilce1",
+    "cityId": "kutahya",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "malatya-merkez",
+    "cityId": "malatya",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "malatya-ilce1",
+    "cityId": "malatya",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "manisa-merkez",
+    "cityId": "manisa",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "manisa-ilce1",
+    "cityId": "manisa",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kahramanmaras-merkez",
+    "cityId": "kahramanmaras",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kahramanmaras-ilce1",
+    "cityId": "kahramanmaras",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mardin-merkez",
+    "cityId": "mardin",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mardin-ilce1",
+    "cityId": "mardin",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mugla-merkez",
+    "cityId": "mugla",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mugla-ilce1",
+    "cityId": "mugla",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mus-merkez",
+    "cityId": "mus",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "mus-ilce1",
+    "cityId": "mus",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "nevsehir-merkez",
+    "cityId": "nevsehir",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "nevsehir-ilce1",
+    "cityId": "nevsehir",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "nigde-merkez",
+    "cityId": "nigde",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "nigde-ilce1",
+    "cityId": "nigde",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "ordu-merkez",
+    "cityId": "ordu",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "ordu-ilce1",
+    "cityId": "ordu",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "rize-merkez",
+    "cityId": "rize",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "rize-ilce1",
+    "cityId": "rize",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sakarya-merkez",
+    "cityId": "sakarya",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sakarya-ilce1",
+    "cityId": "sakarya",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "samsun-merkez",
+    "cityId": "samsun",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "samsun-ilce1",
+    "cityId": "samsun",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "siirt-merkez",
+    "cityId": "siirt",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "siirt-ilce1",
+    "cityId": "siirt",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sinop-merkez",
+    "cityId": "sinop",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sinop-ilce1",
+    "cityId": "sinop",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sivas-merkez",
+    "cityId": "sivas",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sivas-ilce1",
+    "cityId": "sivas",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tekirdag-merkez",
+    "cityId": "tekirdag",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tekirdag-ilce1",
+    "cityId": "tekirdag",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tokat-merkez",
+    "cityId": "tokat",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tokat-ilce1",
+    "cityId": "tokat",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "trabzon-merkez",
+    "cityId": "trabzon",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "trabzon-ilce1",
+    "cityId": "trabzon",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tunceli-merkez",
+    "cityId": "tunceli",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "tunceli-ilce1",
+    "cityId": "tunceli",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sanliurfa-merkez",
+    "cityId": "sanliurfa",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "sanliurfa-ilce1",
+    "cityId": "sanliurfa",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "usak-merkez",
+    "cityId": "usak",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "usak-ilce1",
+    "cityId": "usak",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "van-merkez",
+    "cityId": "van",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "van-ilce1",
+    "cityId": "van",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "yozgat-merkez",
+    "cityId": "yozgat",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "yozgat-ilce1",
+    "cityId": "yozgat",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "zonguldak-merkez",
+    "cityId": "zonguldak",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "zonguldak-ilce1",
+    "cityId": "zonguldak",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "aksaray-merkez",
+    "cityId": "aksaray",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "aksaray-ilce1",
+    "cityId": "aksaray",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bayburt-merkez",
+    "cityId": "bayburt",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "bayburt-ilce1",
+    "cityId": "bayburt",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "karabuk-merkez",
+    "cityId": "karabuk",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "karabuk-ilce1",
+    "cityId": "karabuk",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kilis-merkez",
+    "cityId": "kilis",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "kilis-ilce1",
+    "cityId": "kilis",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "osmaniye-merkez",
+    "cityId": "osmaniye",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "osmaniye-ilce1",
+    "cityId": "osmaniye",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "duzce-merkez",
+    "cityId": "duzce",
+    "name": "Merkez",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  },
+  {
+    "id": "duzce-ilce1",
+    "cityId": "duzce",
+    "name": "İlçe 1",
+    "hasCoast": false,
+    "hasLake": true,
+    "hasRiver": true
+  }
+]

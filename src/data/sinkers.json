@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sinker-1",
+    "name": "Armut Kurşun 50gr",
+    "type": "Armut",
+    "weight": "50g",
+    "bestFor": [
+      "Dip Oltası"
+    ],
+    "description": "Hafif akıntıda tutunur."
+  }
+]

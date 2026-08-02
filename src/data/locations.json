@@ -1,0 +1,224 @@
+[
+  {
+    "cityId": "kocaeli",
+    "districtId": "gebze",
+    "spots": [
+      {
+        "id": "gebze-eskihisar-iskele",
+        "name": "Eskihisar İskelesi",
+        "type": "iskele",
+        "water": "Deniz"
+      },
+      {
+        "id": "gebze-eskihisar-sahil",
+        "name": "Eskihisar Sahili",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "gebze-dalyan",
+        "name": "Gebze Dalyan",
+        "type": "kiyi",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "kocaeli",
+    "districtId": "izmit",
+    "spots": [
+      {
+        "id": "izmit-sekapark",
+        "name": "Sekapark",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "izmit-marina",
+        "name": "İzmit Marina",
+        "type": "marina",
+        "water": "Deniz"
+      },
+      {
+        "id": "izmit-fuari",
+        "name": "Fuar İskelesi",
+        "type": "iskele",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "kocaeli",
+    "districtId": "kandira",
+    "spots": [
+      {
+        "id": "kandira-kerpe",
+        "name": "Kerpe Kayalıkları",
+        "type": "kayalik",
+        "water": "Deniz"
+      },
+      {
+        "id": "kandira-kefken",
+        "name": "Kefken Limanı",
+        "type": "liman",
+        "water": "Deniz"
+      },
+      {
+        "id": "kandira-cebeci",
+        "name": "Cebeci Sahili",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "kandira-pembekayalar",
+        "name": "Pembe Kayalar",
+        "type": "kayalik",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "istanbul",
+    "districtId": "uskudar",
+    "spots": [
+      {
+        "id": "uskudar-kuzguncuk",
+        "name": "Kuzguncuk Sahil",
+        "type": "kiyi",
+        "water": "Deniz"
+      },
+      {
+        "id": "uskudar-kizkulesi",
+        "name": "Kız Kulesi Karşısı",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "uskudar-salacak",
+        "name": "Salacak İskelesi",
+        "type": "iskele",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "istanbul",
+    "districtId": "kadikoy",
+    "spots": [
+      {
+        "id": "kadikoy-moda",
+        "name": "Moda Sahili",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "kadikoy-fenerbahce",
+        "name": "Fenerbahçe Kayalıklar",
+        "type": "kayalik",
+        "water": "Deniz"
+      },
+      {
+        "id": "kadikoy-bostanci",
+        "name": "Bostancı İskelesi",
+        "type": "iskele",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "istanbul",
+    "districtId": "besiktas",
+    "spots": [
+      {
+        "id": "besiktas-ortakoy",
+        "name": "Ortaköy Sahili",
+        "type": "kiyi",
+        "water": "Deniz"
+      },
+      {
+        "id": "besiktas-bebek",
+        "name": "Bebek Parkı Önü",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "besiktas-arnavutkoy",
+        "name": "Arnavutköy Akıntıburnu",
+        "type": "kiyi",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "istanbul",
+    "districtId": "sariyer",
+    "spots": [
+      {
+        "id": "sariyer-kirecburnu",
+        "name": "Kireçburnu Sahili",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "sariyer-tarabya",
+        "name": "Tarabya Koyu",
+        "type": "kiyi",
+        "water": "Deniz"
+      },
+      {
+        "id": "sariyer-rumelifeneri",
+        "name": "Rumeli Feneri Limanı",
+        "type": "liman",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "izmir",
+    "districtId": "konak",
+    "spots": [
+      {
+        "id": "konak-kordon",
+        "name": "Kordonboyu",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "konak-pasaport",
+        "name": "Pasaport İskelesi",
+        "type": "iskele",
+        "water": "Deniz"
+      },
+      {
+        "id": "konak-alsancak",
+        "name": "Alsancak Vapur İskelesi Yanı",
+        "type": "kiyi",
+        "water": "Deniz"
+      }
+    ]
+  },
+  {
+    "cityId": "izmir",
+    "districtId": "urla",
+    "spots": [
+      {
+        "id": "urla-iskele",
+        "name": "Urla İskelesi",
+        "type": "iskele",
+        "water": "Deniz"
+      },
+      {
+        "id": "urla-cesmealti",
+        "name": "Çeşmealtı Sahili",
+        "type": "sahil",
+        "water": "Deniz"
+      },
+      {
+        "id": "urla-goztepe",
+        "name": "Göztepe Kayalıkları",
+        "type": "kayalik",
+        "water": "Deniz"
+      }
+    ]
+  }
+]

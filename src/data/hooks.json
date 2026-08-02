@@ -1,0 +1,13 @@
+[
+  {
+    "id": "hook-1",
+    "name": "10 Numara Çapraz İğne",
+    "type": "Çapraz",
+    "size": "10",
+    "bestFor": [
+      "Yemli",
+      "Çipura"
+    ],
+    "description": "Keskin uçlu genel iğne."
+  }
+]

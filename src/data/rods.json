@@ -1,0 +1,16 @@
+[
+  {
+    "id": "rod-1",
+    "name": "Genel Amaçlı Spin Kamış",
+    "type": "Spin",
+    "length": "270cm",
+    "action": "Medium",
+    "power": "Medium",
+    "bestFor": [
+      "İstavrit",
+      "Lüfer"
+    ],
+    "description": "Kıyıdan atçek için ideal.",
+    "priceRange": "₺₺"
+  }
+]

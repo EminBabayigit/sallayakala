@@ -1,0 +1,57 @@
+[
+  {
+    "id": "baslangic-rehberi",
+    "title": "Balıkçılığa Başlangıç",
+    "description": "İlk oltanızı kurmadan önce bilmeniz gereken her şey",
+    "icon": "🎣",
+    "category": "beginner",
+    "steps": [
+      { "title": "Doğru Yeri Seçin", "content": "Başlangıç için iskele veya korunaklı bir kıyı idealdir. Akıntının az olduğu, rüzgara kapalı bir yer seçin.", "icon": "📍" },
+      { "title": "Basit Takım Hazırlayın", "content": "Teleskopik bir kamış, küçük bir makine ve monofilament misina yeterlidir. Karmaşık takımlara gerek yok.", "icon": "🎯" },
+      { "title": "Doğru Yem Kullanın", "content": "Ekmek, karides veya kum kurdu ile başlayın. Bunlar neredeyse her balığı çeker.", "icon": "🪱" },
+      { "title": "Sabırlı Olun", "content": "Balık avı sabır gerektirir. Oltanızı atın ve beklemeyi öğrenin. Sık sık kontrol edin.", "icon": "⏳" },
+      { "title": "Güvenlik Önce", "content": "Güneş kremi, şapka ve su unutmayın. Kayalıklarda dikkatli olun. Çocuklardan iğneleri uzak tutun.", "icon": "⛑️" }
+    ]
+  },
+  {
+    "id": "dugumleme",
+    "title": "Temel Düğümler",
+    "description": "Her balıkçının bilmesi gereken düğüm teknikleri",
+    "icon": "🪢",
+    "category": "beginner",
+    "steps": [
+      { "title": "Clinch Düğümü", "content": "İğneyi misinaya bağlamanın en temel yolu. Misinayı iğne halkasından geçirin, 5-6 kez sarın, ucunu döngüden geçirin ve sıkın.", "icon": "1️⃣" },
+      { "title": "Palomar Düğümü", "content": "En güçlü düğümlerden biri. Misinayı çift katlayın, halkadan geçirin, basit düğüm atın ve iğneyi döngüden geçirin.", "icon": "2️⃣" },
+      { "title": "Uni Düğümü", "content": "Çok yönlü bir düğüm. Hem iğne bağlamada hem iki misinayı birleştirmede kullanılır.", "icon": "3️⃣" },
+      { "title": "Kan Düğümü", "content": "İki misinayı birleştirmek için ideal. Her iki ucun ucunu da karşılıklı 5'er kez sarın.", "icon": "4️⃣" }
+    ]
+  },
+  {
+    "id": "yem-rehberi",
+    "title": "Yem Rehberi",
+    "description": "Hangi balığa hangi yem kullanılır",
+    "icon": "🪱",
+    "category": "beginner",
+    "steps": [
+      { "title": "Ekmek", "content": "En ucuz ve kolay yem. Kefal, karagöz için ideal. İçini yuvarlayıp iğneye takın.", "icon": "🍞" },
+      { "title": "Karides", "content": "Neredeyse her balığın sevdiği yem. Kuyruk kısmını soyup iğneye takın.", "icon": "🦐" },
+      { "title": "Kum Kurdu", "content": "Çipura, barbunya ve tekir için en etkili yem. Balıkçılardan satın alabilirsiniz.", "icon": "🪱" },
+      { "title": "Midye", "content": "Kayalık bölgelerde çok etkili. Kabuğunu kırıp etini iğneye takın.", "icon": "🦪" },
+      { "title": "Sahte Yem", "content": "Plastik, metal veya silikon yapay yemler. Levrek ve lüfer gibi yırtıcılar için kullanılır.", "icon": "🎣" }
+    ]
+  },
+  {
+    "id": "guvenlik",
+    "title": "Güvenlik Kuralları",
+    "description": "Güvenli balık avı için temel kurallar",
+    "icon": "⛑️",
+    "category": "beginner",
+    "steps": [
+      { "title": "Can Yeleği", "content": "Tekne veya kayalıklardan avlanırken mutlaka can yeleği giyin.", "icon": "🦺" },
+      { "title": "Hava Durumu", "content": "Fırtına, kuvvetli rüzgar veya yağmur beklentisinde avlanmaya çıkmayın.", "icon": "🌤️" },
+      { "title": "İğne Güvenliği", "content": "İğneleri dikkatli kullanın. Kullanmadığınız iğneleri kapaklı tutun.", "icon": "⚠️" },
+      { "title": "Güneş Koruması", "content": "Uzun süre güneşte kalacaksınız. Şapka, güneş gözlüğü ve krem kullanın.", "icon": "☀️" },
+      { "title": "Acil Durum", "content": "Telefonunuzu yanınızda bulundurun. Birini bilgilendirin nereye gittiğinizi.", "icon": "📱" }
+    ]
+  }
+]

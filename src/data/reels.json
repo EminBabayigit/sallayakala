@@ -1,0 +1,14 @@
+[
+  {
+    "id": "reel-1",
+    "name": "3000'lik Spin Makine",
+    "type": "Spin",
+    "size": "3000",
+    "gearRatio": "5.2:1",
+    "bestFor": [
+      "Genel"
+    ],
+    "description": "Dayanıklı ve hafif makine.",
+    "priceRange": "₺₺"
+  }
+]

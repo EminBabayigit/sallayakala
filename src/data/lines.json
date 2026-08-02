@@ -1,0 +1,14 @@
+[
+  {
+    "id": "line-1",
+    "name": "0.12mm İp Misina",
+    "type": "Braid",
+    "diameter": "0.12mm",
+    "strength": "8kg",
+    "bestFor": [
+      "Atçek"
+    ],
+    "description": "Uzağa atışlar için ince ip misina.",
+    "color": "Yeşil"
+  }
+]

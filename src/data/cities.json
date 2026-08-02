@@ -1,0 +1,367 @@
+[
+  {
+    "id": "adana",
+    "name": "Adana",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "adiyaman",
+    "name": "Adıyaman",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "afyonkarahisar",
+    "name": "Afyonkarahisar",
+    "region": "Ege"
+  },
+  {
+    "id": "agri",
+    "name": "Ağrı",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "amasya",
+    "name": "Amasya",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "ankara",
+    "name": "Ankara",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "antalya",
+    "name": "Antalya",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "artvin",
+    "name": "Artvin",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "aydin",
+    "name": "Aydın",
+    "region": "Ege"
+  },
+  {
+    "id": "balikesir",
+    "name": "Balıkesir",
+    "region": "Marmara"
+  },
+  {
+    "id": "bilecik",
+    "name": "Bilecik",
+    "region": "Marmara"
+  },
+  {
+    "id": "bingol",
+    "name": "Bingöl",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "bitlis",
+    "name": "Bitlis",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "bolu",
+    "name": "Bolu",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "burdur",
+    "name": "Burdur",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "bursa",
+    "name": "Bursa",
+    "region": "Marmara"
+  },
+  {
+    "id": "canakkale",
+    "name": "Çanakkale",
+    "region": "Marmara"
+  },
+  {
+    "id": "cankiri",
+    "name": "Çankırı",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "corum",
+    "name": "Çorum",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "denizli",
+    "name": "Denizli",
+    "region": "Ege"
+  },
+  {
+    "id": "diyarbakir",
+    "name": "Diyarbakır",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "edirne",
+    "name": "Edirne",
+    "region": "Marmara"
+  },
+  {
+    "id": "elazig",
+    "name": "Elazığ",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "erzincan",
+    "name": "Erzincan",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "erzurum",
+    "name": "Erzurum",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "eskisehir",
+    "name": "Eskişehir",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "gaziantep",
+    "name": "Gaziantep",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "giresun",
+    "name": "Giresun",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "gumushane",
+    "name": "Gümüşhane",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "hakkari",
+    "name": "Hakkari",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "hatay",
+    "name": "Hatay",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "isparta",
+    "name": "Isparta",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "mersin",
+    "name": "Mersin",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "istanbul",
+    "name": "İstanbul",
+    "region": "Marmara"
+  },
+  {
+    "id": "izmir",
+    "name": "İzmir",
+    "region": "Ege"
+  },
+  {
+    "id": "kars",
+    "name": "Kars",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "kastamonu",
+    "name": "Kastamonu",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "kayseri",
+    "name": "Kayseri",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "kirklareli",
+    "name": "Kırklareli",
+    "region": "Marmara"
+  },
+  {
+    "id": "kirsehir",
+    "name": "Kırşehir",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "kocaeli",
+    "name": "Kocaeli",
+    "region": "Marmara"
+  },
+  {
+    "id": "konya",
+    "name": "Konya",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "kutahya",
+    "name": "Kütahya",
+    "region": "Ege"
+  },
+  {
+    "id": "malatya",
+    "name": "Malatya",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "manisa",
+    "name": "Manisa",
+    "region": "Ege"
+  },
+  {
+    "id": "kahramanmaras",
+    "name": "Kahramanmaraş",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "mardin",
+    "name": "Mardin",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "mugla",
+    "name": "Muğla",
+    "region": "Ege"
+  },
+  {
+    "id": "mus",
+    "name": "Muş",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "nevsehir",
+    "name": "Nevşehir",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "nigde",
+    "name": "Niğde",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "ordu",
+    "name": "Ordu",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "rize",
+    "name": "Rize",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "sakarya",
+    "name": "Sakarya",
+    "region": "Marmara"
+  },
+  {
+    "id": "samsun",
+    "name": "Samsun",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "siirt",
+    "name": "Siirt",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "sinop",
+    "name": "Sinop",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "sivas",
+    "name": "Sivas",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "tekirdag",
+    "name": "Tekirdağ",
+    "region": "Marmara"
+  },
+  {
+    "id": "tokat",
+    "name": "Tokat",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "trabzon",
+    "name": "Trabzon",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "tunceli",
+    "name": "Tunceli",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "sanliurfa",
+    "name": "Şanlıurfa",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "usak",
+    "name": "Uşak",
+    "region": "Ege"
+  },
+  {
+    "id": "van",
+    "name": "Van",
+    "region": "Doğu Anadolu"
+  },
+  {
+    "id": "yozgat",
+    "name": "Yozgat",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "zonguldak",
+    "name": "Zonguldak",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "aksaray",
+    "name": "Aksaray",
+    "region": "İç Anadolu"
+  },
+  {
+    "id": "bayburt",
+    "name": "Bayburt",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "karabuk",
+    "name": "Karabük",
+    "region": "Karadeniz"
+  },
+  {
+    "id": "kilis",
+    "name": "Kilis",
+    "region": "Güneydoğu Anadolu"
+  },
+  {
+    "id": "osmaniye",
+    "name": "Osmaniye",
+    "region": "Akdeniz"
+  },
+  {
+    "id": "duzce",
+    "name": "Düzce",
+    "region": "Karadeniz"
+  }
+]

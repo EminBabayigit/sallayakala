@@ -1,0 +1,19 @@
+[
+  {
+    "id": "rig-1",
+    "name": "Standart Dip Takımı",
+    "description": "Klasik 2 iğneli dip oltası",
+    "type": "Yemli",
+    "components": [
+      "Kurşun",
+      "Misina",
+      "2 İğne"
+    ],
+    "bestFor": [
+      "Çipura",
+      "Karagöz"
+    ],
+    "difficulty": 2,
+    "image": ""
+  }
+]
